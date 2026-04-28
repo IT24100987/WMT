@@ -7,6 +7,11 @@ const itemSchema = new mongoose.Schema(
       required: [true, "Item name is required"],
       trim: true,
     },
+    SerialNumber: {
+      type: String,
+      required: [true, "Serial number is required"],
+      trim: true,
+    },
     category: {
       type: String,
       required: [true, "Category is required"],
